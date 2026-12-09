@@ -24,7 +24,7 @@ pdf-merger/
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Lamoon18/pdf-merger.git]
+   git clone https://github.com/Lamoon18/pdf-merger.git
    cd pdf-merger
    ```
 
